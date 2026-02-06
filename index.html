@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Académico: Análisis de Decisiones</title>
+    <style>
+        /* --- Estilos Generales --- */
+        :root {
+            --primary-color: #003366; /* Azul oscuro institucional */
+            --secondary-color: #005b96; /* Azul medio para acentos */
+            --text-color: #333333;      /* Gris oscuro para texto */
+            --bg-light: #f0f2f5;        /* Fondo gris muy claro */
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-light);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- Encabezado (Cintillo) con tu Nombre --- */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1.author-name {
+            margin: 0;
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header p.author-role {
+            margin: 10px 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* --- Contenedor Principal del Blog --- */
+        .main-container {
+            max-width: 850px;
+            margin: 3rem auto;
+            background: var(--white);
+            padding: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-radius: 10px;
+        }
+
+        /* --- Tipografía y Elementos del Artículo --- */
+        h2.blog-title {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            margin-top: 2rem;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 10px;
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+
+        /* Resaltado de palabras clave */
+        .highlight {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        /* --- Estilos para el Video Responsivo (Se adapta al celular) --- */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* Ratio 16:9 para YouTube */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 2.5rem 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .video-caption {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: -1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        /* --- Sección de Pregunta Abierta --- */
+        .discussion-box {
+            background-color: #eef6fc;
+            border: 2px solid #cce5ff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+        }
+
+        .discussion-box h3 { margin-top: 0; border: none; padding: 0; }
+
+        /* --- Pie de página --- */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary-color);
+            color: rgba(255,255,255,0.7);
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="author-name">Lewis Josue Carreño Diaz</h1>
+        <p class="author-role">Participante | Blog Académico de Investigación de Operaciones</p>
+    </header>
+
+    <div class="main-container">
+        <article>
+            <h2 class="blog-title">Navegando la Incertidumbre: Un Enfoque Analítico a la Toma de Decisiones Operativas</h2>
+            
+            <section id="introduccion">
+                <h3>Introducción</h3>
+                <p>
+                    En el complejo entorno empresarial actual, la intuición ya no es suficiente para garantizar el éxito sostenible. Este blog explora cómo la aplicación rigurosa de la <span class="highlight">Teoría de Decisiones</span> y otros modelos matemáticos relacionados nos permite transformar la incertidumbre en riesgos calculados, proporcionando un marco científico para elegir el mejor curso de acción cuando las consecuencias no son inmediatas ni evidentes.
+                </p>
+            </section>
+
+            <section id="desarrollo">
+                <p>
+                    La <strong>Teoría de Decisiones</strong> es el núcleo de la gestión estratégica moderna. Nos obliga a estructurar los problemas definiendo claramente las alternativas posibles y los estados de la naturaleza que podrían ocurrir. Al utilizar herramientas como las matrices de pago bajo riesgo o los árboles de decisión para problemas secuenciales, podemos asignar probabilidades a diferentes escenarios y calcular el valor esperado, lo que nos permite visualizar objetivamente qué opción maximiza los beneficios o minimiza las pérdidas a largo plazo.
+                </p>
+
+                <div class="video-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/L2kvRkk-RU8" 
+                        title="Explicación de Teoría de Decisiones y Árboles" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="video-caption">Video complementario: Aplicación práctica de árboles de decisión y análisis bayesiano.</p>
+                <p>
+                    Sin embargo, las decisiones no se toman en el vacío; a menudo involucran la interacción con otros agentes o la gestión de flujos. Aquí es donde la <span class="highlight">Teoría de Juegos</span> se vuelve crucial para analizar situaciones de conflicto y cooperación estratégica frente a competidores. Simultáneamente, los <strong>Sistemas de Líneas de Espera</strong> nos ayudan a dimensionar la capacidad operativa para equilibrar el costo de ofrecer un servicio rápido contra el costo de tener clientes insatisfechos esperando en una cola.
+                </p>
+
+                <p>
+                    Adicionalmente, la eficiencia operativa depende en gran medida de la <strong>Teoría de Inventarios</strong>. Mantener el nivel adecuado de stock es un acto de equilibrio financiero delicado: demasiado inventario atrapa capital valioso y genera costos de almacenamiento, mientras que muy poco puede llevar a ventas perdidas y paradas de producción. Los modelos estocásticos nos ayudan a determinar cuándo y cuánto pedir, incluso cuando la demanda futura es incierta.
+                </p>
+
+                <p>
+                    Finalmente, la <strong>Programación Dinámica Estocástica</strong> es la herramienta más potente cuando enfrentamos una secuencia de decisiones interrelacionadas a lo largo del tiempo, donde el resultado de una etapa afecta las opciones disponibles en la siguiente, y donde el azar juega un papel. Este enfoque es vital para planificar inversiones a largo plazo, gestionar recursos hídricos o diseñar políticas de mantenimiento complejas que se adaptan a medida que la situación evoluciona.
+                </p>
+            </section>
+
+            <section id="conclusiones">
+                <h3>Conclusiones</h3>
+                <p>
+                    En resumen, aunque ninguna herramienta matemática puede eliminar por completo el riesgo inherente a los negocios o la ingeniería, la integración de estas teorías proporciona una ventaja competitiva indiscutible. Pasar de la toma de decisiones reactiva a un enfoque proactivo y basado en modelos cuantitativos permite a las organizaciones navegar la volatilidad del mercado con mayor confianza, asegurando que los recursos se utilicen de la manera más racional y productiva posible.
+                </p>
+            </section>
+
+            <div class="discussion-box">
+                <h3>💬 Espacio para el Debate</h3>
+                <p><strong>Pregunta abierta a mis compañeros:</strong> Considerando el auge de la Inteligencia Artificial y el Big Data, ¿creen que los modelos clásicos de la Teoría de Decisiones seguirán siendo relevantes, o serán completamente reemplazados por algoritmos predictivos automatizados que no requieren intervención humana?</p>
+            </div>
+
+        </article>
+    </div>
+
+    <footer>
+        <p>© 2026 Lewis Josue Carreño Diaz - Actividad Académica de Investigación de Operaciones.</p>
+    </footer>
+
+</body>
+</html>
